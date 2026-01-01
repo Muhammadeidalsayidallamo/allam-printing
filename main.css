@@ -1,0 +1,140 @@
+
+/* --- Base & Typography --- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Custom Properties --- */
+:root {
+    --accent-primary: #0ea5e9; /* sky-500 */
+    --accent-primary-hover: #0284c7; /* sky-600 */
+    --header-height: 80px; 
+}
+
+html {
+    color-scheme: dark;
+    scroll-padding-top: calc(var(--header-height) + 20px);
+    -webkit-tap-highlight-color: transparent; /* Remove blue highlight on mobile tap */
+    width: 100%;
+    overflow-x: hidden; /* Ensure no horizontal scroll on the root */
+}
+
+/* --- Base Styles --- */
+body { 
+    scroll-behavior: smooth; 
+    @apply bg-zinc-950 text-zinc-300 antialiased; 
+    width: 100%;
+    overflow-x: hidden; /* Double assurance for body overflow */
+    position: relative;
+    text-rendering: optimizeLegibility;
+}
+
+/* Typography Improvements */
+body[lang="ar"] { 
+    font-family: 'Cairo', 'Poppins', sans-serif; 
+    line-height: 1.6;
+}
+body[lang="en"],
+body[lang="tr"],
+body[lang="fr"] { 
+    font-family: 'Poppins', 'Cairo', sans-serif; 
+}
+
+/* Text Selection Style */
+::selection {
+    @apply bg-sky-500/30 text-sky-200;
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar { 
+    width: 6px; /* Even thinner for elegance */
+    height: 6px;
+}
+::-webkit-scrollbar-track { 
+    background: #09090b; /* zinc-950 */
+}
+::-webkit-scrollbar-thumb { 
+    background-color: #27272a; /* zinc-800 */
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { 
+    background-color: #0ea5e9; /* sky-500 */
+}
+
+/* --- Mobile Optimizations --- */
+@media screen and (max-width: 768px) {
+    /* Prevent iOS zoom on focus for inputs */
+    input, select, textarea {
+        font-size: 16px !important; 
+    }
+}
+
+/* --- Reusable Components --- */
+.btn {
+    @apply inline-flex items-center justify-center font-bold text-center px-6 py-3 rounded-xl transition-all duration-300 ease-out focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-zinc-950 focus:ring-sky-500 transform active:scale-95 select-none disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+    @apply btn bg-gradient-to-r from-sky-500 to-blue-600 text-white hover:shadow-lg hover:shadow-sky-500/25 hover:-translate-y-0.5 border border-transparent;
+}
+
+.btn-secondary {
+    @apply btn bg-zinc-900 text-sky-400 border border-zinc-700 hover:bg-zinc-800 hover:border-sky-500/50 hover:text-sky-300;
+}
+
+/* --- Section Utilities --- */
+section {
+    position: relative;
+    width: 100%;
+    /* Removed global overflow:hidden to allow sticky positioning to work */
+}
+
+.section-bg-light { @apply bg-zinc-950; }
+.section-bg-dark { @apply bg-black; }
+.section-bg-alt { @apply bg-[#0c0c0e]; } /* Very dark zinc */
+
+/* --- Card Styles --- */
+.content-card {
+    @apply bg-zinc-900/60 backdrop-blur-md border border-zinc-800/50 rounded-2xl;
+}
+
+/* --- Process Timeline Line Fix for Mobile --- */
+.process-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 24px;
+    height: 100%;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--accent-primary), #27272a);
+    z-index: 0;
+}
+@media (min-width: 768px) {
+    .process-timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* --- Animations & Utilities --- */
+.animate-spin-slow {
+    animation: spin 3s linear infinite;
+}
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.mask-image-gradient {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+/* Hide scrollbar but allow scrolling */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

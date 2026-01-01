@@ -1,0 +1,36 @@
+
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="alum-frame" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d4d4d8" />
+            <stop offset="50%" stop-color="#a1a1aa" />
+            <stop offset="100%" stop-color="#71717a" />
+        </linearGradient>
+        <linearGradient id="metal-handle" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e4e4e7" />
+            <stop offset="50%" stop-color="#a1a1aa" />
+            <stop offset="100%" stop-color="#52525b" />
+        </linearGradient>
+        <pattern id="mesh" x="0" y="0" width="2" height="2" patternUnits="userSpaceOnUse">
+             <rect width="2" height="2" fill="#18181b"/>
+             <rect x="0" y="0" width="2" height="0.2" fill="#3f3f46" opacity="0.3"/>
+             <rect x="0" y="0" width="0.2" height="2" fill="#3f3f46" opacity="0.3"/>
+        </pattern>
+    </defs>
+    
+    <!-- Frame -->
+    <path d="M8 8 H92 V92 H8 Z M15 15 V85 H85 V15 Z" fill="url(#alum-frame)" stroke="#52525b" stroke-width="1"/>
+    
+    <!-- Mesh -->
+    <rect x="15" y="15" width="70" height="70" fill="url(#mesh)" />
+    
+    <!-- Design -->
+    <path d="M30 30 H38 L42 34 L46 30 H70 V80 H30 V30 Z" fill="#ef4444" />
+    
+    <!-- Squeegee -->
+    <g transform="translate(50, 60) rotate(-8)">
+        <path d="M-32 2 Q0 -10 32 2 V6 H-32 Z" fill="#dc2626" /> <!-- Ink -->
+        <rect x="-34" y="0" width="68" height="14" fill="#27272a" rx="1" /> <!-- Rubber -->
+        <path d="M-36 -18 H36 V2 H-36 Z" fill="url(#metal-handle)" /> <!-- Handle -->
+    </g>
+</svg>
