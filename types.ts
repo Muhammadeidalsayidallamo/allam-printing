@@ -17,6 +17,9 @@ export interface GalleryImage {
   type: string;
   title: MultilingualString;
   span?: 'row' | 'col';
+  tags?: string[];
+  printTechnique?: string;
+  materialNote?: MultilingualString;
 }
 
 export type GalleryCategory = 'all' | 't-shirts' | 'hoodies' | 'bags' | 'uniforms' | 'process';

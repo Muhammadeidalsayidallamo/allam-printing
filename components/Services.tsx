@@ -49,7 +49,7 @@ const Services: React.FC = () => {
             className="grid md:grid-cols-2 gap-8 lg:gap-12"
         >
           {services.map((service, index) => (
-            <ServiceCard key={index} {...service} />
+            <ServiceCard key={index} index={index} {...service} />
           ))}
         </motion.div>
 

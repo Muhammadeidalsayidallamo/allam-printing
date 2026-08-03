@@ -1,7 +1,10 @@
 {
-  "short_name": "Al-Ahed Print",
-  "name": "Al-Ahed Apparel Printing",
-  "description": "High-quality screen printing and DTF services for brands, companies, and individuals.",
+  "short_name": "علام للطباعة",
+  "name": "مطبعة علام – Allam Apparel Printing",
+  "description": "خدمات طباعة الملابس والسلك سكرين والـ DTF الاحترافية للبراندات والمصانع في مصر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["business", "shopping", "lifestyle"],
   "icons": [
     {
       "src": "/favicon.svg",
@@ -10,8 +13,30 @@
       "purpose": "any maskable"
     }
   ],
-  "start_url": ".",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "theme_color": "#09090b",
-  "background_color": "#09090b"
+  "background_color": "#09090b",
+  "shortcuts": [
+    {
+      "name": "طلب عرض سعر",
+      "short_name": "عرض سعر",
+      "description": "احصل على عرض سعر فوري لطباعة كميتك",
+      "url": "/#quote"
+    },
+    {
+      "name": "معرض الأعمال",
+      "short_name": "المعرض",
+      "description": "استعرض سابقة أعمالنا في طباعة الملابس",
+      "url": "/#gallery"
+    },
+    {
+      "name": "خدمات الطباعة",
+      "short_name": "الخدمات",
+      "description": "تعرف على تقنيات السلك سكرين والـ DTF",
+      "url": "/#services"
+    }
+  ]
 }

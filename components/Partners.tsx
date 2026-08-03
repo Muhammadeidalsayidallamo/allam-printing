@@ -109,11 +109,11 @@ const Partners: React.FC = () => {
                       to { transform: translate3d(0,0,0); }
                     }
                     .animate-scroll-left {
-                       animation: scroll-left 60s linear infinite;
+                       animation: scroll-left 22s linear infinite;
                        width: max-content;
                     }
                     .animate-scroll-right {
-                       animation: scroll-right 65s linear infinite;
+                       animation: scroll-right 25s linear infinite;
                        width: max-content;
                     }
                     .group-hover\\/slider\\:pause:hover {

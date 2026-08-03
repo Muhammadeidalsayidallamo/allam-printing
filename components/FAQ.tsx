@@ -131,7 +131,7 @@ const FAQ: React.FC = () => {
                         className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/5 border border-white/10 text-white text-[11px] font-bold uppercase tracking-[0.3em] mb-8"
                     >
                         <FiHelpCircle className="text-sky-500" />
-                        {t.faqTitle}
+                        {language === 'ar' ? 'سؤال وجواب' : 'FAQ'}
                     </motion.div>
                     <StaggeredText text={t.faqTitle} as="h2" className="text-5xl md:text-7xl font-extrabold text-white tracking-tighter mb-8" />
                     <p className="text-xl text-zinc-400 max-w-2xl mx-auto font-light leading-relaxed">{t.faqSubtitle}</p>

@@ -14,6 +14,7 @@ import FloatingSpiritualButtons from './components/FloatingSpiritualButtons';
 import Loader from './components/Loader';
 import ScrollProgress from './components/ScrollProgress';
 import SmartAssistant from './components/SmartAssistant';
+import Background3DCanvas from './components/Background3DCanvas';
 
 // Lazy-loaded main page sections
 const PrintRecommender = lazy(() => import('./components/PrintRecommender'));
@@ -105,7 +106,7 @@ const App: React.FC = () => {
   const [dir, setDir] = useState<'ltr' | 'rtl'>('rtl');
   const [page, setPage] = useState<Page>('home');
   const [pageData, setPageData] = useState<any>(null);
-  
+
   const [selectedImage, setSelectedImage] = useState<GalleryImage | null>(null);
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
   const [showExitPopup, setShowExitPopup] = useState(false);
@@ -173,8 +174,26 @@ const App: React.FC = () => {
     handleSetLanguage(savedLanguage || 'ar');
   }, [handleSetLanguage]);
   
+  // Safely wrap translations with a proxy fallback to 'ar' or 'en'
+  const safeTranslations = new Proxy(translations[language] || {}, {
+    get(target, prop) {
+      if (prop in target) {
+        return target[prop as keyof typeof target];
+      }
+      const arTranslation = translations['ar'];
+      if (arTranslation && prop in arTranslation) {
+        return arTranslation[prop as keyof typeof arTranslation];
+      }
+      const enTranslation = translations['en'];
+      if (enTranslation && prop in enTranslation) {
+        return enTranslation[prop as keyof typeof enTranslation];
+      }
+      return '';
+    }
+  }) as Translations[Language];
+
   useEffect(() => {
-    const t = translations[language];
+    const t = safeTranslations;
     let title = `${t.appName} – ${t.heroTitle}`;
   
     switch (page) {
@@ -262,7 +281,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <LanguageContext.Provider value={{ language, setLanguage: handleSetLanguage, t: translations[language], dir }}>
+    <LanguageContext.Provider value={{ language, setLanguage: handleSetLanguage, t: safeTranslations, dir }}>
       <AzkarModalContext.Provider value={{ openAzkar }}>
           <AnimatePresence>
               {isLoading && <Loader />}
@@ -271,9 +290,18 @@ const App: React.FC = () => {
           <div className="bg-grain"></div>
 
           <div className={`bg-zinc-950 text-zinc-300 transition-colors duration-300 transition-opacity ${isLoading ? 'h-screen overflow-hidden opacity-0' : 'min-h-screen opacity-100 overflow-x-hidden'}`}>
+              {/* 3D Fixed Ambient Canvas */}
+              <Background3DCanvas />
+
+              {/* Global ambient blobs for visual depth - fixed in background */}
+              <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+                  <div className="absolute -top-1/4 -right-1/4 w-[60vw] h-[60vw] max-w-3xl max-h-3xl bg-sky-500/[0.04] rounded-full blur-[120px] animate-[drift1_30s_ease-in-out_infinite]" />
+                  <div className="absolute top-1/2 -left-1/4 w-[50vw] h-[50vw] max-w-2xl max-h-2xl bg-blue-600/[0.04] rounded-full blur-[100px] animate-[drift2_25s_ease-in-out_infinite]" />
+                  <div className="absolute -bottom-1/4 right-1/3 w-[40vw] h-[40vw] max-w-xl max-h-xl bg-violet-600/[0.03] rounded-full blur-[90px] animate-[drift3_35s_ease-in-out_infinite]" />
+              </div>
               <ScrollProgress />
               <Header onNavigate={handleNavigate} currentPage={page} />
-              <main className="min-h-screen">
+              <main className="min-h-screen relative z-10">
                   <AnimatePresence mode="wait">
                       <motion.div
                           key={page}

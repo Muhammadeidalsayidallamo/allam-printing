@@ -7,8 +7,8 @@ import type { Page } from '../types';
 
 const socialLinks = {
     whatsapp: 'https://wa.me/201012379950',
-    facebookPage: 'https://www.facebook.com/Allam.Clothing.Printing/',
-    facebookProfile: 'https://www.facebook.com/muhammad.abn.allam',
+    facebookPage: 'https://www.facebook.com/profile.php?id=61592110839693',
+    facebookProfile: 'https://www.facebook.com/profile.php?id=61590407287677',
     instagram: 'https://www.instagram.com/mohamed.alam8945/',
     twitter: 'https://x.com/alsayid_eid',
     youtube: 'https://www.youtube.com/@BeyondLimits-l2w',
@@ -136,6 +136,9 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                             <a href={socialLinks.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-green-500 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaWhatsapp size={20} /></a>
                             <a href={socialLinks.facebookPage} target="_blank" rel="noopener noreferrer" className="hover:text-blue-500 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaFacebook size={20} /></a>
                             <a href={socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-pink-500 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaInstagram size={20} /></a>
+                            <a href={socialLinks.youtube} target="_blank" rel="noopener noreferrer" className="hover:text-red-600 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaYoutube size={20} /></a>
+                            <a href={socialLinks.tiktok} target="_blank" rel="noopener noreferrer" className="hover:text-zinc-200 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaTiktok size={20} /></a>
+                            <a href={socialLinks.twitter} target="_blank" rel="noopener noreferrer" className="hover:text-sky-400 transition-colors bg-zinc-900 p-2 rounded-lg border border-zinc-800"><FaTwitter size={20} /></a>
                         </div>
                     </motion.div>
 
@@ -180,9 +183,13 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 {/* Bottom Bar */}
                 <motion.div variants={itemVariants} className="mt-16 pt-8 border-t border-zinc-900 text-center flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-zinc-500">
                     <p>&copy; {new Date().getFullYear()} {t.footerCopyright}</p>
-                    <div className="flex items-center gap-1">
-                        <span>{t.footerDevelopedBy}</span>
-                        <span className="text-red-500">❤</span>
+                    <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-1">
+                            <span>{t.footerDevelopedBy}</span>
+                            <span className="text-red-500">❤</span>
+                        </div>
+                        <span className="text-zinc-700">|</span>
+                        <span>{t.footerMadeWithPassion}</span>
                     </div>
                 </motion.div>
             </motion.div>

@@ -194,52 +194,72 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, currentPage }) => {
     return (
         <>
             <motion.header
-                className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-zinc-950/90 backdrop-blur-xl border-b border-zinc-800 shadow-lg py-2' : 'bg-transparent py-4'}`}
+                className="fixed top-4 left-0 right-0 z-50 transition-all duration-300 px-4 sm:px-6 lg:px-8 pointer-events-none"
             >
-                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="flex items-center justify-between">
-                        {/* Logo */}
-                        <button onClick={() => handleNavClick('home', '#home')} className="flex items-center space-x-3 rtl:space-x-reverse text-white group outline-none z-50 relative">
+                <div className={`mx-auto max-w-7xl rounded-full border transition-all duration-300 pointer-events-auto flex items-center justify-between ${
+                    isScrolled 
+                        ? 'bg-zinc-950/75 backdrop-blur-xl border-zinc-800/80 shadow-2xl shadow-black/60 py-2.5 px-6' 
+                        : 'bg-zinc-950/25 backdrop-blur-md border-white/5 py-3.5 px-6'
+                }`}>
+                    {/* Logo & Live Status */}
+                    <div className="flex items-center space-x-3 rtl:space-x-reverse z-50 relative">
+                        <button onClick={() => handleNavClick('home', '#home')} className="flex items-center space-x-3 rtl:space-x-reverse text-white group outline-none">
                             <div className="transform group-hover:scale-105 transition-transform duration-300">
                                 <Logo />
                             </div>
-                            <span className="text-lg md:text-xl font-bold tracking-tight text-white group-hover:text-sky-400 transition-colors">
-                               {t.appName}
-                            </span>
+                            <div className="flex flex-col text-right rtl:text-right">
+                                <span className="text-lg md:text-xl font-bold tracking-tight text-white group-hover:text-sky-400 transition-colors">
+                                   {t.appName}
+                                </span>
+                                <span className="hidden md:flex items-center gap-1.5 text-[10px] text-emerald-400 font-medium">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                                    <span>متاح 24/7</span>
+                                </span>
+                            </div>
                         </button>
+                    </div>
 
-                        {/* Desktop Nav */}
-                        <nav className="hidden lg:flex items-center space-x-1 rtl:space-x-reverse bg-zinc-900/50 backdrop-blur-md rounded-full px-2 py-1.5 border border-zinc-800">
-                            {mainNavLinks.map(link => (
+                    {/* Desktop Nav */}
+                    <nav className="hidden lg:flex items-center space-x-1 rtl:space-x-reverse bg-zinc-900/40 backdrop-blur-md rounded-full px-2 py-1.5 border border-zinc-800/50">
+                        {mainNavLinks.map(link => {
+                            const isActive = (currentPage === 'home' && activeSection === link.id) || (currentPage === link.page && link.id !== 'home' && activeSection === '');
+                            return (
                                 <button 
                                     key={link.id} 
                                     onClick={() => handleNavClick(link.page as Page, link.href)} 
-                                    className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${ (currentPage === 'home' && activeSection === link.id) || (currentPage === link.page && link.id !== 'home' && activeSection === '') ? 'text-white bg-zinc-800 shadow-inner' : 'text-zinc-400 hover:text-white hover:bg-zinc-800/50'}`}
+                                    className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 z-10 ${ isActive ? 'text-white' : 'text-zinc-400 hover:text-white hover:bg-zinc-800/20'}`}
                                 >
+                                    {isActive && (
+                                        <motion.div 
+                                            layoutId="activeNavTab"
+                                            className="absolute inset-0 bg-sky-500/10 border border-sky-500/30 rounded-full shadow-[0_0_15px_rgba(14,165,233,0.15)] -z-10"
+                                            transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                                        />
+                                    )}
                                     {link.label}
                                 </button>
-                            ))}
-                            <NavDropdown 
-                                links={dropdownNavLinks} 
-                                onNavigate={handleNavClick}
-                                activeSection={activeSection}
-                                currentPage={currentPage}
-                            />
-                        </nav>
+                            );
+                        })}
+                        <NavDropdown 
+                            links={dropdownNavLinks} 
+                            onNavigate={handleNavClick}
+                            activeSection={activeSection}
+                            currentPage={currentPage}
+                        />
+                    </nav>
 
-                        {/* Actions */}
-                        <div className="flex items-center space-x-3 rtl:space-x-reverse z-50 relative">
-                            <div className="hidden sm:block">
-                                <LanguageSwitcher />
-                            </div>
-                            <button 
-                                onClick={() => setIsMenuOpen(!isMenuOpen)} 
-                                className="lg:hidden p-2.5 text-zinc-200 bg-zinc-900/80 backdrop-blur-md rounded-xl border border-zinc-800 focus:outline-none active:scale-95 transition-transform" 
-                                aria-label="Menu"
-                            >
-                               {isMenuOpen ? <FiX size={22}/> : <FiMenu size={22}/>}
-                            </button>
+                    {/* Actions */}
+                    <div className="flex items-center space-x-3 rtl:space-x-reverse z-50 relative">
+                        <div className="hidden sm:block">
+                            <LanguageSwitcher />
                         </div>
+                        <button 
+                            onClick={() => setIsMenuOpen(!isMenuOpen)} 
+                            className="lg:hidden p-2.5 text-zinc-200 bg-zinc-900/80 backdrop-blur-md rounded-xl border border-zinc-800 focus:outline-none active:scale-95 transition-transform" 
+                            aria-label="Menu"
+                        >
+                           {isMenuOpen ? <FiX size={22}/> : <FiMenu size={22}/>}
+                        </button>
                     </div>
                 </div>
             </motion.header>

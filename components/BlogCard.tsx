@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { LanguageContext } from '../App';
 import type { BlogPost, Page } from '../types';
 import { FiArrowRight, FiCalendar, FiUser, FiShare2, FiCheck } from 'react-icons/fi';
+import Tilt from './Tilt';
 
 interface BlogCardProps {
   post: BlogPost;
@@ -47,10 +48,11 @@ const BlogCard: React.FC<BlogCardProps> = ({ post, onNavigate }) => {
   };
 
   return (
-    <div 
-        className="group h-full relative cursor-pointer rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-colors duration-300 shadow-lg hover:shadow-2xl"
-        onClick={() => onNavigate('article', post)}
-    >
+    <Tilt className="h-full">
+      <div 
+          className="group h-full relative cursor-pointer rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-all duration-300 shadow-lg hover:shadow-2xl"
+          onClick={() => onNavigate('article', post)}
+      >
         {/* Image Section */}
         <div className="relative h-64 overflow-hidden">
             <div className="absolute inset-0 bg-gray-900/20 group-hover:bg-transparent transition-colors z-10"></div>
@@ -129,7 +131,8 @@ const BlogCard: React.FC<BlogCardProps> = ({ post, onNavigate }) => {
                 </div>
             </div>
         </div>
-    </div>
+      </div>
+    </Tilt>
   );
 };
 

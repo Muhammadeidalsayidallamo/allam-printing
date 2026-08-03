@@ -16,10 +16,10 @@ export const blogPosts: BlogPost[] = [
       fr: 'Conseils de conception',
     },
     title: {
-      en: '⚠️ 5 Mistakes That Ruin Any Design Before Printing (And How to Avoid Them at Al-Ahed Printing)',
-      ar: '⚠️ 5 أخطاء بتخرب أي تصميم قبل الطباعة (وإزاي تتجنبها في مطبعة العَهْد)',
-      tr: '⚠️ Baskıdan Önce Herhangi Bir Tasarımı Mahveden 5 Hata (ve Al-Ahed Printing\'de Bunlardan Nasıl Kaçınılır)',
-      fr: '⚠️ 5 erreurs qui ruinent n\'importe quel design avant l\'impression (et comment les éviter chez Al-Ahed Printing)',
+      en: '⚠️ 5 Mistakes That Ruin Any Design Before Printing (And How to Avoid Them at Allam Printing)',
+      ar: '⚠️ 5 أخطاء بتخرب أي تصميم قبل الطباعة (وإزاي تتجنبها في مطبعة علام)',
+      tr: '⚠️ Baskıdan Önce Herhangi Bir Tasarımı Mahveden 5 Hata (ve Allam Printing\'de Bunlardan Nasıl Kaçınılır)',
+      fr: '⚠️ 5 erreurs qui ruinent n\'importe quel design avant l\'impression (et comment les éviter chez Allam Printing)',
     },
     excerpt: {
       en: 'Most people think printing is the last step... but the truth is, printing reveals every flaw in the design. A small line, a wrong color, an unreviewed size—every tiny detail can ruin months of work.',
@@ -34,7 +34,7 @@ export const blogPosts: BlogPost[] = [
 الطباعة بتكشف كل غلطة في التصميم.
 خط صغير؟ لون مش مضبوط؟ مقاس مش متراجع؟
 كل تفصيلة صغيرة ممكن تبوّظ نتيجة شهور من الشغل.
-عشان كده في مطبعة العَهْد بنراجع كل تصميم كأنه بتاعنا،
+عشان كده في مطبعة علام بنراجع كل تصميم كأنه بتاعنا،
 وده اللي بيخلينا دايمًا نطلع شغل “نضيف من أول مرة”.
 تعالى نشوف أكتر 5 أخطاء بتخرب أي تصميم قبل الطباعة — وإزاي تتجنبها زي المحترفين.
 
@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
 لكن المطبعة بتشتغل على ألوان الطباعة (CMYK).
 النتيجة؟
 الألوان بتطلع مختلفة تمامًا بعد الطباعة — الأحمر يبقى نبيتي، والأزرق يبهت.
-🎯 نصيحة مطبعة العَهْد:
+🎯 نصيحة مطبعة علام:
 من أول لحظة افتح ملفك على نظام CMYK، وخلّي كل لون Spot Color لو الطباعة سلك سكرين.
 ده بيضمنلك إن اللون اللي شايفه هو اللي هيتطبع فعلاً.
 
@@ -51,7 +51,7 @@ export const blogPosts: BlogPost[] = [
 فيه فرق بين إنك تصمم للتشيرت، وإنك تصمم على التيشيرت.
 ناس كتير تعمل اللوجو كبير أو صغير جدًا،
 ولما يتطبع يطلع شكله غريب على الجسم أو على المقاس.
-🎯 نصيحة مطبعة العَهْد:
+🎯 نصيحة مطبعة علام:
 اعمل دايمًا Mockup حقيقي قبل الطباعة،
 وشوف التصميم على مقاس التيشيرت نفسه (S / M / L / XL).
 ده هيوفّرلك وجع دماغ بعدين.
@@ -59,14 +59,14 @@ export const blogPosts: BlogPost[] = [
 🔡 الخطأ الثالث: عدم تحويل الخطوط إلى Outlines
 أكتر مشكلة بنشوفها يوميًا في المطبعة — الخط متغيّر أو ناقص!
 وده بيحصل لأن الملف بيحتوي على Font مش متسطّب على جهاز المطبعة.
-🎯 نصيحة مطبعة العَهْد:
+🎯 نصيحة مطبعة علام:
 قبل ما تبعت الملف، حوّل كل النصوص إلى Outlines أو Curves.
 كده مش هتخسر شكل الخط الأصلي مهما اتفتح الملف في أي جهاز.
 
 🖼️ الخطأ الرابع: الصور ضعيفة الجودة (Low Resolution)
 بعض العملاء يبعتوا تصميم فيه صور واخدها من الإنترنت،
 وبمجرد ما تتطبع تطلع مشوشة جدًا أو مكسّرة.
-🎯 نصيحة مطبعة العَهْد:
+🎯 نصيحة مطبعة علام:
 اشتغل دايمًا على صور بدقة 300 DPI أو أكتر.
 ولو الصورة مأخوذة من موبايل أو موقع، لازم تتنظف وتتحسّن قبل الطباعة.
 
@@ -74,16 +74,16 @@ export const blogPosts: BlogPost[] = [
 الخطأ ده بسيط جدًا لكن بيكلف كتير.
 الطباعة ليها تفاصيل كتير زي نوع الحبر (بلاستزول أو مائي)،
 نوع القماش، وعدد الألوان، ومكان الطباعة.
-🎯 نصيحة مطبعة العَهْد:
+🎯 نصيحة مطبعة علام:
 قبل ما تجهز التصميم، كلّم المطبعة اللي هتشتغل معاها.
-إحنا في مطبعة العَهْد بنراجع كل مشروع مع العميل خطوة بخطوة،
+إحنا في مطبعة علام بنراجع كل مشروع مع العميل خطوة بخطوة،
 وبنساعدك تختار الطريقة الأنسب عشان النتيجة تطلع زي ما انت شايفها في دماغك.
 
 ✅ الخلاصة:
 الطباعة مش مجرد مرحلة تنفيذ…
 دي اللمسة الأخيرة اللي بتحوّل التصميم لمنتج بيبيع نفسه.
 لو عايز شغلك يطلع احترافي، لازم تراجع كل خطوة من البداية،
-أو ببساطة تسيبها لفريق مطبعة العَهْد،
+أو ببساطة تسيبها لفريق مطبعة علام،
 اللي شغله دايمًا شعارنا فيه واضح:
 🎨 Your Story in Every Print.`,
       en: `🎯 Introduction:
@@ -92,7 +92,7 @@ But the truth is? 👇
 Printing reveals every flaw in the design.
 A small line? An incorrect color? An unreviewed size?
 Every tiny detail can ruin months of work.
-That's why at Al-Ahed Printing, we review every design as if it were our own,
+That's why at Allam Printing, we review every design as if it were our own,
 which is why we always produce "clean work from the first time."
 Let's look at the top 5 mistakes that ruin any design before printing—and how to avoid them like a pro.
 
@@ -101,7 +101,7 @@ Many designers work with screen colors (RGB),
 but the print shop works with print colors (CMYK).
 The result?
 The colors come out completely different after printing—red turns into burgundy, and blue becomes dull.
-🎯 Al-Ahed Printing's Tip:
+🎯 Allam Printing's Tip:
 From the very first moment, open your file in CMYK mode, and keep each color as a Spot Color if you're screen printing.
 This ensures that the color you see is the color that will actually be printed.
 
@@ -109,7 +109,7 @@ This ensures that the color you see is the color that will actually be printed.
 There's a difference between designing for a t-shirt and designing on a t-shirt.
 Many people make the logo too big or too small,
 and when it's printed, it looks strange on the body or for the size.
-🎯 Al-Ahed Printing's Tip:
+🎯 Allam Printing's Tip:
 Always create a realistic mockup before printing,
 and view the design on the actual t-shirt size (S / M / L / XL).
 This will save you a headache later.
@@ -117,14 +117,14 @@ This will save you a headache later.
 🔡 Mistake #3: Not Converting Fonts to Outlines
 The most common problem we see daily at the print shop—the font is changed or missing!
 This happens because the file contains a font that is not installed on the print shop's computer.
-🎯 Al-Ahed Printing's Tip:
+🎯 Allam Printing's Tip:
 Before sending the file, convert all text to Outlines or Curves.
 This way, you won't lose the original font's appearance no matter which device the file is opened on.
 
 🖼️ Mistake #4: Low-Resolution Images
 Some clients send a design with images taken from the internet,
 and as soon as they are printed, they appear very blurry or pixelated.
-🎯 Al-Ahed Printing's Tip:
+🎯 Allam Printing's Tip:
 Always work with images at a resolution of 300 DPI or higher.
 If the image is from a mobile phone or a website, it must be cleaned and enhanced before printing.
 
@@ -132,16 +132,16 @@ If the image is from a mobile phone or a website, it must be cleaned and enhance
 This mistake is very simple but costs a lot.
 Printing has many details like the type of ink (plastisol or water-based),
 the type of fabric, the number of colors, and the print location.
-🎯 Al-Ahed Printing's Tip:
+🎯 Allam Printing's Tip:
 Before preparing the design, talk to the print shop you'll be working with.
-At Al-Ahed Printing, we review every project with the client step-by-step,
+At Allam Printing, we review every project with the client step-by-step,
 and we help you choose the most suitable method so the result turns out exactly as you envision it.
 
 ✅ Conclusion:
 Printing is not just an execution stage…
 It's the final touch that turns a design into a product that sells itself.
 If you want your work to be professional, you must review every step from the beginning,
-or simply leave it to the Al-Ahed Printing team,
+or simply leave it to the Allam Printing team,
 whose work always reflects our clear motto:
 🎨 Your Story in Every Print.`,
       tr: `🎯 Giriş:
@@ -150,11 +150,11 @@ Ama gerçek şu ki? 👇
 Baskı, tasarımdaki her hatayı ortaya çıkarır.
 Küçük bir çizgi mi? Yanlış bir renk mi? Gözden geçirilmemiş bir boyut mu?
 Her küçük ayrıntı ayların emeğini mahvedebilir.
-Bu yüzden Al-Ahed Printing'de her tasarımı kendimizinmiş gibi inceleriz,
+Bu yüzden Allam Printing'de her tasarımı kendimizinmiş gibi inceleriz,
 ve bu yüzden her zaman "ilk seferde temiz iş" çıkarırız.
 Baskıdan önce herhangi bir tasarımı mahveden en büyük 5 hataya ve bunlardan bir profesyonel gibi nasıl kaçınılır göz atalım.
 
-🎯 Al-Ahed Printing'in İpucu:
+🎯 Allam Printing'in İpucu:
 İlk andan itibaren dosyanızı CMYK modunda açın ve serigrafi baskı yapıyorsanız her rengi Spot Renk olarak tutun.
 Bu, gördüğünüz rengin gerçekten basılacak renk olmasını sağlar.
 
@@ -162,7 +162,7 @@ Bu, gördüğünüz rengin gerçekten basılacak renk olmasını sağlar.
 Baskı sadece bir uygulama aşaması değildir…
 Tasarımı kendi kendini satan bir ürüne dönüştüren son dokunuştur.
 İşinizin profesyonel olmasını istiyorsanız, her adımı baştan gözden geçirmelisiniz,
-veya basitçe Al-Ahed Printing ekibine bırakın,
+veya basitçe Allam Printing ekibine bırakın,
 çalışmaları her zaman açık mottomuzu yansıtır:
 🎨 Her Baskıda Sizin Hikayeniz.`,
       fr: `🎯 Introduction :
@@ -171,11 +171,11 @@ Mais la vérité ? 👇
 L'impression révèle chaque défaut du design.
 Une petite ligne ? Une mauvaise couleur ? Une taille non vérifiée ?
 Chaque petit détail peut ruiner des mois de travail.
-C'est pourquoi, chez Al-Ahed Printing, nous examinons chaque design comme s'il était le nôtre,
+C'est pourquoi, chez Allam Printing, nous examinons chaque design comme s'il était le nôtre,
 et c'est pourquoi nous produisons toujours un "travail propre du premier coup".
 Jetons un coup d'œil aux 5 erreurs les plus courantes qui ruinent n'importe quel design avant l'impression - et comment les éviter comme un pro.
 
-🎯 Conseil de Al-Ahed Printing :
+🎯 Conseil de Allam Printing :
 Dès le premier instant, ouvrez votre fichier en mode CMJN et conservez chaque couleur en tant que couleur d'accompagnement si vous faites de la sérigraphie.
 Cela garantit que la couleur que vous voyez est celle qui sera réellement imprimée.
 
@@ -183,11 +183,11 @@ Cela garantit que la couleur que vous voyez est celle qui sera réellement impri
 L'impression n'est pas seulement une étape d'exécution…
 C'est la touche finale qui transforme un design en un produit qui se vend tout seul.
 Si vous voulez que votre travail soit professionnel, vous devez revoir chaque étape depuis le début,
-ou simplement le laisser à l'équipe de Al-Ahed Printing,
+ou simplement le laisser à l'équipe de Allam Printing,
 dont le travail reflète toujours notre devise claire :
 🎨 Votre histoire dans chaque impression.`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-12-15',
   },
     {
@@ -241,7 +241,7 @@ dont le travail reflète toujours notre devise claire :
 لأن العين بتحس بالجودة.
 السطح النظيف، الحواف الدقيقة، الألوان المشبعة —
 كل ده بيفرّق وبيخلي العميل يحترم البراند حتى قبل ما يعرف اسمه.
-وده بالضبط اللي إحنا بنوصله في مطبعة العَهْد.
+وده بالضبط اللي إحنا بنوصله في مطبعة علام.
 
 🧵 4. بتخدم الخامة بدل ما تبوّظها
 في بعض أنواع الطباعة، الحبر بيغطي القماش بالكامل فيخنقه.
@@ -257,12 +257,12 @@ dont le travail reflète toujours notre devise claire :
 إلا إنها بتضمنلك إن المنتج يفضل بنفس الجمال بعد سنة كاملة.
 وده الفرق بين “منتج بيبيع” و“منتج بيعيش”.
 
-💬 كلمة من مطبعة العَهْد:
-في مطبعة العَهْد، إحنا مش بنطبع ألوان،
+💬 كلمة من مطبعة علام:
+في مطبعة علام، إحنا مش بنطبع ألوان،
 إحنا بنحوّل التصميم لفن حقيقي يتحسّ في كل تفصيلة.
 سواء بتبدأ براند جديد أو بتجدد خط إنتاجك،
  خلّينا نساعدك تخلي كل طبعة تحكي قصتك... بحرفية السلك سكرين.
-🎯 مطبعة العَهْد – Your Story in Every Print.`,
+🎯 مطبعة علام – Your Story in Every Print.`,
       en: `🌟 Introduction:
 Not every print is considered art,
 but in screen printing... every print has a soul.
@@ -270,34 +270,34 @@ From the moment the ink touches the fabric until the t-shirt comes out of the pr
 there is precision, feeling, and a balance between ink and material.
 This is what always makes screen printing the hallmark of artists and brands that think about quality, not just quantity.
 
-💬 A word from Al-Ahed Printing:
-At Al-Ahed Printing, we don't just print colors,
+💬 A word from Allam Printing:
+At Allam Printing, we don't just print colors,
 we transform the design into a true art that can be felt in every detail.
 Whether you are starting a new brand or renewing your production line,
 let us help you make every print tell your story... with the craftsmanship of screen printing.
-🎯 Al-Ahed Printing – Your Story in Every Print.`,
+🎯 Allam Printing – Your Story in Every Print.`,
       tr: `🌟 Giriş:
 Her baskı sanat sayılmaz,
 ama serigrafi baskıda... her baskının bir ruhu vardır.
 
-💬 Al-Ahed Printing'den bir söz:
-Al-Ahed Printing'de sadece renk basmıyoruz,
+💬 Allam Printing'den bir söz:
+Allam Printing'de sadece renk basmıyoruz,
 tasarımı her ayrıntıda hissedilebilen gerçek bir sanata dönüştürüyoruz.
 İster yeni bir marka kuruyor olun ister üretim hattınızı yeniliyor olun,
 her baskının hikayenizi anlatmasına yardımcı olalım... serigrafi baskının ustalığıyla.
-🎯 Al-Ahed Printing – Her Baskıda Sizin Hikayeniz.`,
+🎯 Allam Printing – Her Baskıda Sizin Hikayeniz.`,
       fr: `🌟 Introduction :
 Toute impression n'est pas considérée comme de l'art,
 mais en sérigraphie... chaque impression a une âme.
 
-💬 Un mot de Al-Ahed Printing :
-Chez Al-Ahed Printing, nous n'imprimons pas seulement des couleurs,
+💬 Un mot de Allam Printing :
+Chez Allam Printing, nous n'imprimons pas seulement des couleurs,
 nous transformons le design en un véritable art qui se ressent dans chaque détail.
 Que vous lanciez une nouvelle marque ou renouveliez votre ligne de production,
 laissez-nous vous aider à faire en sorte que chaque impression raconte votre histoire... avec le savoir-faire de la sérigraphie.
-🎯 Al-Ahed Printing – Votre histoire dans chaque impression.`,
+🎯 Allam Printing – Votre histoire dans chaque impression.`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-12-12',
   },
   {
@@ -371,7 +371,7 @@ laissez-nous vous aider à faire en sorte que chaque impression raconte votre hi
 لو بتدور على طباعة شكلها احترافي، تعيش، وتبيع نفسها من أول نظرة،
 فالإجابة سهلة:
 السلك سكرين مش مجرد طباعة — دي علامة جودة.
-وفي مطبعة العَهْد إحنا مش بنقدّم طباعة عادية،
+وفي مطبعة علام إحنا مش بنقدّم طباعة عادية،
 إحنا بنقدّم هوية بصريّة متكاملة لبراندك،
 بطباعة سلك سكرين تخلّي كل تيشيرت يحكي قصتك…
 Your Story in Every Print. 🎯`,
@@ -386,7 +386,7 @@ Let's explain why every successful brand chooses it without hesitation.
 If you are looking for a print that looks professional, lasts, and sells itself at first glance,
 the answer is simple:
 Screen printing is not just printing — it's a mark of quality.
-And at Al-Ahed Printing, we don't just offer regular printing,
+And at Allam Printing, we don't just offer regular printing,
 we offer a complete visual identity for your brand,
 with screen printing that makes every t-shirt tell your story…
 Your Story in Every Print. 🎯`,
@@ -401,7 +401,7 @@ Her başarılı markanın neden tereddüt etmeden onu seçtiğini açıklayalım
 Profesyonel görünen, dayanan ve ilk bakışta kendini satan bir baskı arıyorsanız,
 cevap basit:
 Serigrafi baskı sadece baskı değil - bir kalite işaretidir.
-Ve Al-Ahed Printing'de sadece sıradan baskı sunmuyoruz,
+Ve Allam Printing'de sadece sıradan baskı sunmuyoruz,
 markanız için eksiksiz bir görsel kimlik sunuyoruz,
 her tişörtün hikayenizi anlattığı serigrafi baskı ile…
 Her Baskıda Sizin Hikayeniz. 🎯`,
@@ -416,12 +416,12 @@ Expliquons pourquoi chaque marque à succès la choisit sans hésitation.
 Si vous cherchez une impression qui a l'air professionnelle, qui dure et qui se vend au premier regard,
 la réponse est simple :
 La sérigraphie n'est pas seulement une impression - c'est une marque de qualité.
-Et chez Al-Ahed Printing, nous n'offrons pas seulement une impression ordinaire,
+Et chez Allam Printing, nous n'offrons pas seulement une impression ordinaire,
 nous offrons une identité visuelle complète pour votre marque,
 avec une sérigraphie qui fait que chaque t-shirt raconte votre histoire…
 Votre histoire dans chaque impression. 🎯`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-12-09',
   },
     {
@@ -514,7 +514,7 @@ Le succès d'un design ne réside pas seulement dans l'idée, mais dans sa prép
 Chaque minute que vous passez à préparer correctement le fichier vous fera gagner du temps et de l'argent plus tard,
 et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-12-06',
   },
   {
@@ -534,14 +534,14 @@ et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
       fr: '💰 Comment calculons-nous le coût de la sérigraphie de t-shirts ?',
     },
     excerpt: {
-      en: 'A question we often get at "Al-Ahed Printing": "How much does it cost to print a t-shirt? And why do prices vary from one design to another?" The answer is simple... because the price of screen printing is determined by a set of factors.',
-      ar: 'سؤال بيجيلنا كتير في "مطبعة العَهْد": "سعر طباعة التيشيرت بكام؟ وليه الأسعار بتختلف من تصميم لتاني؟" الجواب بسيط… لأن سعر الطباعة بالسلك سكرين بيتحدد حسب مجموعة عوامل.',
-      tr: '"Al-Ahed Printing"de sıkça aldığımız bir soru: "Bir tişört basmanın maliyeti ne kadar? Ve fiyatlar neden bir tasarımdan diğerine değişiyor?" Cevap basit... çünkü serigrafi baskı fiyatı bir dizi faktöre göre belirlenir.',
-      fr: 'Une question que nous recevons souvent chez "Al-Ahed Printing" est : "Combien coûte l\'impression d\'un t-shirt ? Et pourquoi les prix varient-ils d\'un design à l\'autre ?" La réponse est simple... car le prix de la sérigraphie est déterminé par un ensemble de facteurs.',
+      en: 'A question we often get at "Allam Printing": "How much does it cost to print a t-shirt? And why do prices vary from one design to another?" The answer is simple... because the price of screen printing is determined by a set of factors.',
+      ar: 'سؤال بيجيلنا كتير في "مطبعة علام": "سعر طباعة التيشيرت بكام؟ وليه الأسعار بتختلف من تصميم لتاني؟" الجواب بسيط… لأن سعر الطباعة بالسلك سكرين بيتحدد حسب مجموعة عوامل.',
+      tr: '"Allam Printing"de sıkça aldığımız bir soru: "Bir tişört basmanın maliyeti ne kadar? Ve fiyatlar neden bir tasarımdan diğerine değişiyor?" Cevap basit... çünkü serigrafi baskı fiyatı bir dizi faktöre göre belirlenir.',
+      fr: 'Une question que nous recevons souvent chez "Allam Printing" est : "Combien coûte l\'impression d\'un t-shirt ? Et pourquoi les prix varient-ils d\'un design à l\'autre ?" La réponse est simple... car le prix de la sérigraphie est déterminé par un ensemble de facteurs.',
     },
     content: {
       ar: `مقدمة:
-سؤال بيجيلنا كتير في "مطبعة العَهْد":
+سؤال بيجيلنا كتير في "مطبعة علام":
 "سعر طباعة التيشيرت بكام؟ وليه الأسعار بتختلف من تصميم لتاني؟"
 الجواب بسيط… لأن سعر الطباعة بالسلك سكرين بيتحدد حسب مجموعة عوامل زي عدد الألوان، مساحة التصميم، نوع القماش، والكمية المطلوبة.
 في المقال ده، هنشرحلك إزاي بيتم حساب التكلفة خطوة بخطوة، علشان تبقى فاهم كل تفصيلة قبل ما تبدأ الطباعة.
@@ -559,7 +559,7 @@ et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
 المساحة بتفرق جدًا في السعر، لأن:
 التصميم الكبير بيستهلك حبر أكثر وبيحتاج وقت أطول في الطباعة.
 التصميم الصغير (على الصدر مثلًا) أرخص من التصميم اللي يغطي واجهة التيشيرت بالكامل.
-📌 عندنا في "مطبعة العَهْد"، الأسعار بتتقسم حسب المساحات التالية:
+📌 عندنا في "مطبعة علام"، الأسعار بتتقسم حسب المساحات التالية:
 - صغيرة: 10×10 سم (لوجو صغير على الصدر)
 - متوسطة: 20×30 سم (تصميم أمامي متوسط)
 - كبيرة: 35×45 سم (تصميم يغطي واجهة التيشيرت)
@@ -576,7 +576,7 @@ et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
 📌 مثال:
 20 قطعة = سعر أعلى للقطعة.
 200 قطعة = نفس التصميم بسعر أقل لكل تيشيرت.
-علشان كده بننصح دايمًا عملائنا في "مطبعة العَهْد" إنهم يطبعوا كميات مناسبة لتقليل التكلفة.
+علشان كده بننصح دايمًا عملائنا في "مطبعة علام" إنهم يطبعوا كميات مناسبة لتقليل التكلفة.
 
 🔧 خامسًا: طريقة التجفيف والتشطيب
 بعد الطباعة، القطع بتدخل مرحلة التجفيف بالحرارة لضمان ثبات اللون.
@@ -586,7 +586,7 @@ et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
 - تعبئة في شنط أو كراتين حسب الطلب.
 الخدمات دي بتضيف تكلفة بسيطة لكنها بتخلي المنتج النهائي احترافي وجاهز للبيع.
 
-💬 من "مطبعة العَهْد":
+💬 من "مطبعة علام":
 هدفنا إن العميل يفهم إن السعر مش مجرد رقم، لكنه ناتج عن جودة الخامات، ودقة الطباعة، وعدد المراحل اللي بتمر بيها القطعة.
 بنقدملك أفضل سعر مقابل أعلى جودة ممكنة، مع التزام تام في المواعيد ودقة التنفيذ.
 
@@ -599,34 +599,34 @@ et fera en sorte que le résultat soit exactement comme vous l'imaginez 💥`,
 السعر الإجمالي بيتحدد بناءً على عدد الألوان + مساحة التصميم + الكمية، وبيطلع أوتوماتيك في نظام التسعير عندنا.
 (لو محتاج سعر فوري لتصميمك، تقدر تبعت لنا التصميم وهنحسب التكلفة بدقة خلال دقائق.)`,
       en: `Introduction:
-A question we often get at "Al-Ahed Printing":
+A question we often get at "Allam Printing":
 "How much does t-shirt printing cost? And why do prices vary from one design to another?"
 The answer is simple... because the price of screen printing is determined by a set of factors like the number of colors, design area, fabric type, and the required quantity.
 In this article, we will explain how the cost is calculated step-by-step, so you understand every detail before you start printing.
 
-💬 From "Al-Ahed Printing":
+💬 From "Allam Printing":
 Our goal is for the client to understand that the price is not just a number, but a result of the quality of materials, printing precision, and the number of stages the piece goes through.
 We offer you the best price for the highest possible quality, with full commitment to deadlines and execution accuracy.`,
       tr: `Giriş:
-"Al-Ahed Printing"de sıkça aldığımız bir soru:
+"Allam Printing"de sıkça aldığımız bir soru:
 "Tişört baskı maliyeti ne kadar? Ve fiyatlar neden bir tasarımdan diğerine değişiyor?"
 Cevap basit... çünkü serigrafi baskı fiyatı renk sayısı, tasarım alanı, kumaş türü ve gereken miktar gibi bir dizi faktöre göre belirlenir.
 Bu makalede, baskıya başlamadan önce her ayrıntıyı anlamanız için maliyetin nasıl adım adım hesaplandığını açıklayacağız.
 
-💬 "Al-Ahed Printing"den:
+💬 "Allam Printing"den:
 Amacımız, müşterinin fiyatın sadece bir sayı olmadığını, malzemelerin kalitesinin, baskı hassasiyetinin ve parçanın geçtiği aşamaların sayısının bir sonucu olduğunu anlamasıdır.
 Teslim tarihlerine ve uygulama doğruluğuna tam bağlılıkla, mümkün olan en yüksek kalite için size en iyi fiyatı sunuyoruz.`,
       fr: `Introduction :
-Une question que nous recevons souvent chez "Al-Ahed Printing" :
+Une question que nous recevons souvent chez "Allam Printing" :
 "Combien coûte l'impression d'un t-shirt ? Et pourquoi les prix varient-ils d'un design à l'autre ?"
 La réponse est simple... car le prix de la sérigraphie est déterminé par un ensemble de facteurs tels que le nombre de couleurs, la surface du design, le type de tissu et la quantité requise.
 Dans cet article, nous vous expliquerons comment le coût est calculé étape par étape, afin que vous compreniez chaque détail avant de commencer à imprimer.
 
-💬 De "Al-Ahed Printing" :
+💬 De "Allam Printing" :
 Notre objectif est que le client comprenne que le prix n'est pas seulement un chiffre, mais le résultat de la qualité des matériaux, de la précision de l'impression et du nombre d'étapes par lesquelles passe la pièce.
 Nous vous offrons le meilleur prix pour la plus haute qualité possible, avec un engagement total envers les délais et la précision de l'exécution.`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-12-03',
   },
   {
@@ -640,20 +640,20 @@ Nous vous offrons le meilleur prix pour la plus haute qualité possible, avec un
       fr: 'Notre processus',
     },
     title: {
-      en: '👕 Stages of Printed T-Shirt Production at Al-Ahed Printing',
-      ar: '👕 مراحل إنتاج التيشيرت المطبوع في مطبعة العَهْد',
-      tr: '👕 Al-Ahed Printing\'de Baskılı Tişört Üretim Aşamaları',
-      fr: '👕 Étapes de production de t-shirts imprimés chez Al-Ahed Printing',
+      en: '👕 Stages of Printed T-Shirt Production at Allam Printing',
+      ar: '👕 مراحل إنتاج التيشيرت المطبوع في مطبعة علام',
+      tr: '👕 Allam Printing\'de Baskılı Tişört Üretim Aşamaları',
+      fr: '👕 Étapes de production de t-shirts imprimés chez Allam Printing',
     },
     excerpt: {
-      en: 'At "Al-Ahed Printing," we believe that printing is not just color on fabric, but a complete journey that begins with a simple idea and ends with a piece of art that expresses the identity of the client or brand.',
-      ar: 'في "مطبعة العَهْد"، إحنا مؤمنين إن الطباعة مش مجرد لون على قماش، لكنها رحلة كاملة تبدأ بفكرة بسيطة وتنتهي بقطعة فنية بتعبّر عن هوية العميل أو البراند.',
-      tr: '"Al-Ahed Printing" olarak, baskının sadece kumaş üzerindeki renk olmadığına, basit bir fikirle başlayıp müşterinin veya markanın kimliğini ifade eden bir sanat eseriyle biten eksiksiz bir yolculuk olduğuna inanıyoruz.',
-      fr: 'Chez "Al-Ahed Printing", nous croyons que l\'impression n\'est pas seulement de la couleur sur du tissu, mais un voyage complet qui commence par une idée simple et se termine par une œuvre d\'art qui exprime l\'identité du client ou de la marque.',
+      en: 'At "Allam Printing," we believe that printing is not just color on fabric, but a complete journey that begins with a simple idea and ends with a piece of art that expresses the identity of the client or brand.',
+      ar: 'في "مطبعة علام"، إحنا مؤمنين إن الطباعة مش مجرد لون على قماش، لكنها رحلة كاملة تبدأ بفكرة بسيطة وتنتهي بقطعة فنية بتعبّر عن هوية العميل أو البراند.',
+      tr: '"Allam Printing" olarak, baskının sadece kumaş üzerindeki renk olmadığına, basit bir fikirle başlayıp müşterinin veya markanın kimliğini ifade eden bir sanat eseriyle biten eksiksiz bir yolculuk olduğuna inanıyoruz.',
+      fr: 'Chez "Allam Printing", nous croyons que l\'impression n\'est pas seulement de la couleur sur du tissu, mais un voyage complet qui commence par une idée simple et se termine par une œuvre d\'art qui exprime l\'identité du client ou de la marque.',
     },
     content: {
       ar: `مقدمة:
-في "مطبعة العَهْد"، إحنا مؤمنين إن الطباعة مش مجرد لون على قماش،
+في "مطبعة علام"، إحنا مؤمنين إن الطباعة مش مجرد لون على قماش،
 لكنها رحلة كاملة تبدأ بفكرة بسيطة وتنتهي بقطعة فنية بتعبّر عن هوية العميل أو البراند.
 عشان كده، بنهتم بكل تفصيلة من أول التصميم لحد التغليف، علشان نضمنلك جودة متكاملة وثقة تدوم.
 
@@ -664,7 +664,7 @@ Nous vous offrons le meilleur prix pour la plus haute qualité possible, avec un
 - تحديد عدد الألوان المطلوبة.
 - اختيار المقاس المناسب للطباعة حسب مقاس التيشيرت.
 - اقتراح التعديلات اللي تضمن إن الطباعة تطلع بأعلى دقة.
-📌 نصيحة: لو لسه بتبدأ في تصميم البراند بتاعك، فريق "مطبعة العَهْد" ممكن يساعدك في ضبط التصميم بألوان مناسبة للطباعة السلك سكرين أو DTF.
+📌 نصيحة: لو لسه بتبدأ في تصميم البراند بتاعك، فريق "مطبعة علام" ممكن يساعدك في ضبط التصميم بألوان مناسبة للطباعة السلك سكرين أو DTF.
 
 🎨 المرحلة الثانية: تجهيز الشبلونة وتصويرها
 بعد اعتماد التصميم، بنبدأ في تجهيز الشبلونات (Screens) اللي هنطبع بيها.
@@ -705,39 +705,39 @@ Nous vous offrons le meilleur prix pour la plus haute qualité possible, avec un
 - جودة الخياطة ونظافة المنتج.
 بعدها بنغلف القطع بطريقة احترافية تحافظ على شكلها ونظافتها، سواء هتتسلم للعميل مباشرة أو تتجه للبيع في المحلات.
 
-💬 من مطبعة العَهْد:
+💬 من مطبعة علام:
 نظام العمل عندنا معمول علشان يوفرلك أفضل توازن بين الجودة والسرعة.
 سواء كنت بتطبع كمية صغيرة لبراند ناشئ أو آلاف القطع لمصنع أو شركة كبيرة،
 إحنا بنضمنلك نفس الجودة في كل قطعة.`,
       en: `Introduction:
-At "Al-Ahed Printing," we believe that printing is not just color on fabric,
+At "Allam Printing," we believe that printing is not just color on fabric,
 but a complete journey that begins with a simple idea and ends with a piece of art that expresses the identity of the client or brand.
 That's why we pay attention to every detail from design to packaging, to ensure integrated quality and lasting trust.
 
-💬 From Al-Ahed Printing:
+💬 From Allam Printing:
 Our work system is designed to provide you with the best balance between quality and speed.
 Whether you are printing a small quantity for a startup brand or thousands of pieces for a factory or a large company,
 we guarantee you the same quality in every piece.`,
       tr: `Giriş:
-"Al-Ahed Printing" olarak, baskının sadece kumaş üzerindeki renk olmadığına,
+"Allam Printing" olarak, baskının sadece kumaş üzerindeki renk olmadığına,
 basit bir fikirle başlayıp müşterinin veya markanın kimliğini ifade eden bir sanat eseriyle biten eksiksiz bir yolculuk olduğuna inanıyoruz.
 Bu yüzden, entegre kalite ve kalıcı güven sağlamak için tasarımdan ambalaja kadar her ayrıntıya dikkat ediyoruz.
 
-💬 Al-Ahed Printing'den:
+💬 Allam Printing'den:
 Çalışma sistemimiz, kalite ve hız arasında en iyi dengeyi sağlamak için tasarlanmıştır.
 İster yeni başlayan bir marka için küçük bir miktar, ister bir fabrika veya büyük bir şirket için binlerce parça basıyor olun,
 her parçada aynı kaliteyi garanti ederiz.`,
       fr: `Introduction :
-Chez "Al-Ahed Printing", nous croyons que l'impression n'est pas seulement de la couleur sur du tissu,
+Chez "Allam Printing", nous croyons que l'impression n'est pas seulement de la couleur sur du tissu,
 mais un voyage complet qui commence par une idée simple et se termine par une œuvre d'art qui exprime l'identité du client ou de la marque.
 C'est pourquoi nous prêtons attention à chaque détail, du design à l'emballage, pour garantir une qualité intégrée et une confiance durable.
 
-💬 De Al-Ahed Printing :
+💬 De Allam Printing :
 Notre système de travail est conçu pour vous offrir le meilleur équilibre entre qualité et rapidité.
 Que vous imprimiez une petite quantité pour une marque en démarrage ou des milliers de pièces pour une usine ou une grande entreprise,
 nous vous garantissons la même qualité pour chaque pièce.`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-11-30',
   },
   {
@@ -768,7 +768,7 @@ nous vous garantissons la même qualité pour chaque pièce.`,
 في عالم طباعة السلك سكرين، فيه 3 أنواع رئيسية من الأحبار:
 البلاستزول (Plastisol)، المائي (Water Based)، والوتر بيس (Hybrid / Discharge).
 كل نوع منهم له مميزاته واستخداماته الخاصة، واختيار النوع الصح بيعتمد على نوع القماش، التصميم، والنتيجة المطلوبة.
-في "مطبعة العَهْد" بنساعدك تختار الأنسب لمشروعك. تابع القراءة لتعرف الفرق.
+في "مطبعة علام" بنساعدك تختار الأنسب لمشروعك. تابع القراءة لتعرف الفرق.
 
 1. حبر البلاستزول (Plastisol Ink):
 ده النوع الأشهر والأكثر استخدامًا.
@@ -801,7 +801,7 @@ nous vous garantissons la même qualité pour chaque pièce.`,
       en: `Introduction:
 Choosing the right type of ink is one of the most important factors determining print quality and color durability.
 In screen printing, there are 3 main types: Plastisol, Water-Based, and Hybrid/Discharge.
-At "Al-Ahed Printing", we help you choose the best fit for your project.
+At "Allam Printing", we help you choose the best fit for your project.
 
 1. Plastisol Ink:
 The most common and widely used type.
@@ -886,7 +886,7 @@ Conclusion :
 Couleurs vives et bon prix ? 👉 Plastisol.
 Toucher doux et qualité premium ? 👉 À base d'eau ou Décharge.`,
     },
-    author: 'Al-Ahed Printing',
+    author: 'Allam Printing',
     date: '2023-11-28',
   },
 ];

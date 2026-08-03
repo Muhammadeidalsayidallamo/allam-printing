@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Temporary test logs & screenshots
+chrome_*.txt
+tsc_errors.txt
+screenshot_*.png
+ss_*.png
+*.cjs
+
