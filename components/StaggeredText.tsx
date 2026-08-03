@@ -30,7 +30,7 @@ const wordVariants: Variants = {
 };
 
 const StaggeredText: React.FC<StaggeredTextProps> = ({ text, as: Component = 'h2', className }) => {
-  const words = text.split(' ');
+  const words = text.split(' ').filter(Boolean);
 
   return (
     <Component className={className}>
@@ -40,13 +40,13 @@ const StaggeredText: React.FC<StaggeredTextProps> = ({ text, as: Component = 'h2
         whileInView="visible"
         viewport={{ once: true, amount: 0.5 }}
         aria-label={text}
-        style={{ display: 'inline-block' }}
+        className="inline-flex flex-wrap justify-center gap-x-[0.35em] gap-y-[0.1em]"
       >
         {words.map((word, index) => (
           <motion.span
             key={index}
             variants={wordVariants}
-            style={{ display: 'inline-block', marginRight: '0.25em' }}
+            className="inline-block"
           >
             {word}
           </motion.span>

@@ -78,6 +78,12 @@ const About: React.FC = () => {
         '/story3.jpg'
     ];
 
+    const fallbackImages = [
+        'https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=800&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop',
+        'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800&auto=format&fit=crop'
+    ];
+
     useEffect(() => {
         if (isPaused) return;
         const timer = setInterval(() => {
@@ -179,6 +185,12 @@ const About: React.FC = () => {
                                         key={currentImageIndex}
                                         src={storyImages[currentImageIndex]}
                                         alt={`Allam Printing Story ${currentImageIndex + 1}`}
+                                        onError={(e) => {
+                                            const target = e.target as HTMLImageElement;
+                                            if (target && fallbackImages[currentImageIndex]) {
+                                                target.src = fallbackImages[currentImageIndex];
+                                            }
+                                        }}
                                         initial={{ opacity: 0, scale: 1.15 }}
                                         animate={{ opacity: 1, scale: 1.05 }}
                                         exit={{ opacity: 0, scale: 0.95 }}
